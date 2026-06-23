@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated paper."
+title: "Tabular Learning Revisited: An Empirical Study of Tabular Classification"
+authors:
+  - family-names: "Zabërgja"
+    given-names: "Guri"
+    email: "zabergjg@informatik.uni-freiburg.de"
+    affiliation: "Department of Computer Science, University of Freiburg"
+  - family-names: "Kadra"
+    given-names: "Arlind"
+    email: "arlind.kadra@utn.de"
+    affiliation: "Department of Computer Science, University of Technology Nuremberg"
+  - family-names: "Frey"
+    given-names: "Christian M. M."
+    email: "christian.frey@utn.de"
+    affiliation: "Department of Computer Science, University of Technology Nuremberg"
+  - family-names: "Grabocka"
+    given-names: "Josif"
+    email: "josif.grabocka@utn.de"
+    affiliation: "Department of Computer Science, University of Technology Nuremberg"
+year: 2026
+url: "https://openreview.net/forum?id=I8BIGp4XOb"
+preferred-citation:
+  type: article
+  title: "Tabular Learning Revisited: An Empirical Study of Tabular Classification"
+  authors:
+    - family-names: "Zabërgja"
+      given-names: "Guri"
+    - family-names: "Kadra"
+      given-names: "Arlind"
+    - family-names: "Frey"
+      given-names: "Christian M. M."
+    - family-names: "Grabocka"
+      given-names: "Josif"
+  journal: "Transactions on Machine Learning Research"
+  year: 2026
+  url: "https://openreview.net/forum?id=I8BIGp4XOb"

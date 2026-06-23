@@ -1,0 +1,9 @@
+tabpfnv2_results
+.idea
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info
+*.egg

@@ -1,0 +1,26 @@
+# Local experiment outputs
+**/wandb/
+**/lightning_logs/
+**/tabpfnv2_results/
+LightGBM/results/
+
+# Local caches and generated files
+**/__pycache__/
+*.py[cod]
+**/.ipynb_checkpoints/
+**/docs/_build/
+
+# Local IDE and OS metadata
+**/.idea/
+*.swp
+*.swo
+*:Zone.Identifier
+
+# Large local artifacts
+*.ckpt
+*.pth
+*.pt
+*.whl
+*.tar
+TPBerta/scripts/finetune/default/checkpoints/
+TPBerta/scripts/finetune/default/data/
