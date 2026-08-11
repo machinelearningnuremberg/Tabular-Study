@@ -2,8 +2,8 @@
 
 Code for **Tabular Learning Revisited: An Empirical Study of Tabular Classification**.
 
-The paper is currently submitted to Transactions on Machine Learning Research
-(TMLR). The OpenReview page is available at:
+The paper has been accepted for publication in Transactions on Machine Learning
+Research (TMLR). The OpenReview page is available at:
 https://openreview.net/forum?id=I8BIGp4XOb
 
 ## Overview
@@ -24,20 +24,6 @@ This repository includes code adapted from third-party projects. Their original
 licenses are retained in the corresponding subdirectories.
 
 ***
-
-## Citation
-
-If you use this code, please cite:
-
-```bibtex
-@article{zabergja2026tabular,
-  title={Tabular Learning Revisited: An Empirical Study of Tabular Classification},
-  author={Zab{\"e}rgja, Guri and Kadra, Arlind and Frey, Christian M. M. and Grabocka, Josif},
-  journal={Transactions on Machine Learning Research},
-  year={2026},
-  url={https://openreview.net/forum?id=I8BIGp4XOb}
-}
-```
 
 ## Setup
 
@@ -179,3 +165,21 @@ echo "DONE"
 echo "Finished at  : $(date)"
 ```
 </details>
+
+***
+
+## Citation
+
+If you find this work useful, please cite:
+
+```bibtex
+@article{zab{\"e}rgja2026tabular,
+    title={Tabular Learning Revisited: An Empirical Study of Tabular Classification},
+    author={Guri Zab{\"e}rgja and Arlind Kadra and Christian Frey and Josif Grabocka},
+    journal={Transactions on Machine Learning Research},
+    issn={2835-8856},
+    year={2026},
+    url={https://openreview.net/forum?id=I8BIGp4XOb},
+    note={}
+}
+```
